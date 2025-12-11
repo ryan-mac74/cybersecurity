@@ -11,7 +11,7 @@ html, body {
     background: rgb(11, 18, 31);
 }
 
-header{
+header {
     position: sticky;
     top: 0;
     background: rgb(11, 18, 31);
@@ -21,17 +21,16 @@ header{
     z-index: 1000;
 }
 
-.sticky-header{
+.sticky-header {
     width: 100vw;
     max-width: 1300px;
     margin: 0 auto;
-
     display: flex;
     align-items: center;
     gap: 5vw;
 }
 
-.logo img{
+.logo img {
     transform: scale(0.9);
 }
 
@@ -39,7 +38,7 @@ nav {
     display: flex;
 }
 
-nav ul{
+nav ul {
     display: flex;
     gap :3vw;
     list-style: none;
@@ -47,11 +46,12 @@ nav ul{
     margin: 0;
 }
 
-nav a:hover , .actions a:hover{
+nav a:hover , .actions a:hover {
     color: #9FEF00;
     text-shadow: 0 0 2px #acff06b2;
 }
-nav a , .actions a{
+
+nav a , .actions a {
     position: relative;
     text-decoration: none;
     color: rgb(164, 177, 205);
@@ -59,6 +59,38 @@ nav a , .actions a{
     transition: color 0.3s ease;
 }
 
+nav ul li {
+    position: relative;
+}
+
+nav ul li .sublist {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #c2ddf7b3;
+    padding: 10px 0;
+    border-radius: 5px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.25);
+    min-width: 200px;
+    z-index: 1500;
+}
+
+nav ul li:hover > .sublist {
+    display: block;
+}
+
+nav ul li .sublist li a {
+    display: block;
+    padding: 8px 16px;
+    text-decoration: none;
+    color: #000000;
+    white-space: nowrap;
+}
+
+nav ul li .sublist li a:hover {
+    background: #f5f5f5;
+}
 
 nav a::after, .actions a:not(.cta)::after {
     content: "";
@@ -73,12 +105,11 @@ nav a::after, .actions a:not(.cta)::after {
     border-radius: 2px;
 }
 
-nav a:hover::after, .actions a:not(.cta):hover::after{
+nav a:hover::after, .actions a:not(.cta):hover::after {
     width: 100%;
 }
 
-
-.actions{
+.actions {
     margin-left: auto;
     display: flex;
     align-items: center;
@@ -86,8 +117,7 @@ nav a:hover::after, .actions a:not(.cta):hover::after{
     font-weight: 600;
 }
 
-
-.actions .divider{
+.actions .divider {
     display: inline-block;
     width: 1px;
     height: 40px;
@@ -96,18 +126,17 @@ nav a:hover::after, .actions a:not(.cta):hover::after{
     margin: 0 4px;
 }
 
-.actions .cta{
+.actions .cta {
     color: rgb(33, 37, 41);
     padding: 15px 20px;
     background: #9FEF00;
     border-radius: 4px;
 }
 
-.actions .cta:hover{
+.actions .cta:hover {
     color: rgb(33, 37, 41);
     background: #b3f52f;
 }
-
 
 .hero {
     position: relative;
@@ -118,7 +147,6 @@ nav a:hover::after, .actions a:not(.cta):hover::after{
     overflow: hidden;
     color: white;
 }
-
 
 .bg-video {
     position: absolute;
@@ -256,6 +284,7 @@ nav a:hover::after, .actions a:not(.cta):hover::after{
     padding: 2rem;
     transition: transform 0.3s ease;
 }
+
 .add-link {
     display: block;
     text-decoration: none;
@@ -479,7 +508,6 @@ footer {
     transition: filter .3s;
 }
 
-
 .footer-icon:hover {
     filter: invert(71%) sepia(80%) saturate(1000%) hue-rotate(80deg) brightness(7);
 }
@@ -508,5 +536,159 @@ footer {
     font-size: 0.9rem;
 }
 
+.card-ctn {
+    width: 95%;
+    margin: 5% auto;
+}
 
+.card {
+    display: flex;
+    flex-direction: column;
+    background-color: #13161f;
+    border: 2px solid #252b3b;
+    border-radius: 10px;
+    overflow: hidden;
+    color: white;
+}
 
+.main {
+    padding: 25px;
+}
+
+.card .img {
+    width: 100%;
+    display: block;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.25);
+}
+
+.subtitle {
+    color: rgb(164, 177, 205);
+    font-size: 0.8em;
+    margin: 0 0 4px 0;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.title {
+    font-size: 2em;
+    margin: 0 0 20px 0;
+    color: white;
+    font-weight: bold;
+}
+
+.desc {
+    color: rgb(164, 177, 205);
+    line-height: 1.5;
+}
+
+.more {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+    gap: 15px;
+}
+
+.btn {
+    color: rgb(29, 5, 57);
+    background-color: #84c502;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #b3f52f;
+    transform: translateY(-2px);
+}
+
+.price-ctn {
+    display: flex;
+    flex-direction: column;
+}
+
+.label {
+    font-size: 0.8em;
+    color: rgb(97, 108, 136);
+}
+
+.price {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: white;
+    line-height: 1.2;
+}
+
+.sidebar {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    background-color: #1a202c;
+    border-left: 2px solid #252b3b;
+    padding: 15px;
+    gap: 15px;
+}
+
+.sb-item {
+    display: flex;
+    gap: 5px;
+}
+
+.sb-label {
+    color: rgb(59, 63, 73);
+    font-size: 0.8em;
+}
+
+.sb-value {
+    margin: 10px;
+    font-size: 0.8em;
+    color: white;
+    font-weight: bold;
+}
+
+.sb-link {
+    display: flex;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.8em;
+    align-items: center;
+    gap: 5px;
+}
+
+.sb-link:hover {
+    text-shadow: 0 0 5px rgba(159, 239, 0, 0.4);
+}
+
+@media (min-width: 768px) {
+    .card-ctn {
+        width: 75%;
+    }
+
+    .card {
+        flex-direction: row;
+    }
+
+    .main {
+        flex: 1.8;
+    }
+    
+    .sidebar {
+        flex: 0.2;
+        border-left: none;
+        border-top: 2px solid #252b3b;
+        flex-direction: column;
+    }
+}
+
+@media (min-width: 1024px) {
+    .main {
+        flex: 1.5;
+    }
+
+    .sidebar {
+        flex: 0.5;
+    }
+}
