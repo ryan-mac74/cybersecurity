@@ -662,6 +662,95 @@ footer {
     text-shadow: 0 0 5px rgba(159, 239, 0, 0.4);
 }
 
+.resources-header {
+    display: flex;
+    width: 100%;
+    color: white;
+	padding: 0 9vw;
+	margin: 2vw 0 1vw 0;
+	font: roboto;
+	font-size: 1.5rem;
+	align-items:center;
+	gap: 4vw;
+}
+
+.page-title{
+	flex: nowrap;
+	margin-right: 9vw;
+}
+
+.search-form-div{	
+	flex: 1;
+}
+
+.search-form{
+	display: flex;
+	background: #182232;
+	border-radius: 6px;
+	width:100%;
+	padding:0.75rem
+}
+
+.search-form input{
+	background: transparent;
+	border: none;
+	color: #6C757D;
+	box-shadow: none;
+	outline: none;
+	min-width:0;
+	flex: 1;
+	font-size: 1rem;
+}
+
+.search-btn{
+	color: #141D2B;
+    padding: 0.75rem 1.5rem;
+    background: #9FEF00;
+	border: none;
+    border-radius: 4px;
+	font-weight: bold;
+}
+
+.search-btn:hover{
+	background: #BBFF34;
+}
+
+.button-list {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 9vw;
+  gap: 10px;
+  padding: 0;
+}
+
+.button-list button {
+	color: white;
+    padding: 8px 16px;
+    background: #2C384A;
+	border: none;
+    border-radius: 50px;
+	width: fit-content;
+	white-space: nowrap;
+	font-size: calc(1em + 2px);
+}
+
+.button-list button:hover {
+	color: #141D2B;
+    padding: 8px 16px;
+    background: #9FEF00;
+	border: none;
+    border-radius: 50px;
+}
+
+.button-list .allres-btn {
+	color: #141D2B;
+    padding: 8px 16px;
+    background: #9FEF00;
+	border: none;
+    border-radius: 50px;
+	width: fit-content;
+}
+
 @media (min-width: 768px) {
     .card-ctn {
         width: 75%;
