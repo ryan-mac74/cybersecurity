@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="../style.css">
+        <title>HackTheBox</title>
+    </head>
+    <body>
+        <header>
+
+            <div class="sticky-header">
+                <div class="logo">
+                    <a href="index.html"><img src="../img/mega-menu-logo-htb.svg" alt="Logo"></a>
+                </div>
+                <nav>
+                    <ul>
+                        <li>
+                            <a href="#">Products</a>
+                            <ul class="sublist">
+                                <li><a href="#">Courses & Learning Paths</a></li>
+                                <li><a href="certifications.html">Industry Certifications</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#">Solutions</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="#">Company</a></li>
+                    </ul>
+                </nav>
+                <div class="actions">
+                    <a href="#">Business</a>
+                    <span class="divider"></span>
+                    <a href="#">Login</a>
+                    <a href="#" class="cta">Get Started</a>
+                </div>
+            </div>
+
+        </header>
+
+        <main>
+			<div class="resources-header">
+				<div class="page-title"><h1>All resources</h1></div>
+				<div class="search-form-div">
+					<form action="search" method="get" class="search-form">
+						<input type="search" name="q" placeholder="Type / to search">
+						<button type="submit" class="search-btn">Search</button>
+					</form>
+				</div>
+			</div>
+			<div class="button-list">
+				<button class="allres-btn">All resources</button>
+				<button>Industry reports</button>
+				<button>Webinars</button>
+				<button>Community AMAs</button>
+				<button>Learn with HTB</button>
+				<button>Governance & compliance</button>
+				<button>Customer stories</button>
+				<button>Cheatsheets</button>
+				<button>Glossary</button>
+				<button>Guides & templates</button>
+				<button>Podcasts</button>
+				<button>Quizzes</button>
+				<button>Parrot OS</button>
+				<button>Demo center</button>
+			</div>		
+			
+            <footer>
+                <div class="left">
+                    <img src="../img/footer-svg/facebook.svg" alt="facebook" class="footer-icon">
+                    <img src="../img/footer-svg/instagram.svg" alt="instagram" class="footer-icon">
+                    <img src="../img/footer-svg/x.svg" alt="x" class="footer-icon">
+                    <img src="../img/footer-svg/linkedin.svg" alt="linkedin" class="footer-icon">
+                    <img src="../img/footer-svg/tiktok.svg" alt="tiktok" class="footer-icon">
+                    <img src="../img/footer-svg/youtube.svg" alt="youtube" class="footer-icon">
+                    <img src="../img/footer-svg/reddit.svg" alt="reddit" class="footer-icon">
+                    <img src="../img/footer-svg/discord.svg" alt="discord" class="footer-icon">
+                    <img src="../img/footer-svg/rss.svg" alt="rss" class="footer-icon">
+                </div>
+                <div class="right">
+                    <a href="#">Cookie Settings</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">User Agreement</a>
+                    <span>&copy; 2025 Hack The Box</span>
+                </div>
+            </footer>
+
+        </main>
+    </body>
+</html>
