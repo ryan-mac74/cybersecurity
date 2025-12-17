@@ -750,7 +750,83 @@ footer {
     border-radius: 50px;
 	width: fit-content;
 }
+.featured {
+	margin: 8vh 9vw;
+	display: flex;
+	flex-wrap: wrap;
+	border: 1px solid #263143;
+	border-radius: 10px;
+	background:
+		radial-gradient(
+			120% 60% at 50% 0%,
+			#1A2F48 0%,
+			#142437 45%,
+			rgba(20, 36, 55, 0) 70%
+		),
+		linear-gradient(
+			180deg,
+			#132030 0%,
+			#121F2F 22%,
+			#111B29 38%,
+			#101927 65%
+		);
 
+	background-repeat: no-repeat;
+	background-position: right top;
+}
+
+.featured a {
+	width: 100%;
+	height: 100%;
+	text-decoration: none;
+	display: flex;
+	position: relative;
+}
+
+.featured-img{
+	width:50%;
+}
+
+.featured-img img{
+	margin: 5%;
+	width: 90%;
+	height: auto;
+	border-radius: 10px;
+	transition: transform 0.5s ease;
+	transform-origin: center center;
+}
+
+.featured  a:hover img {
+	transform: scale(1.05);
+}
+
+.featured-txt {
+	width:50%;
+	position: relative;
+}
+
+.featured-txt h2 {
+	margin: 5%;
+	color: white;
+	font-weight: 600;
+	font-size: 1.8em;
+}
+
+.featured-txt  p {
+	position: absolute;
+	bottom: 5%;
+	left: 5%;
+	right: 5%;
+	margin: 0;
+	color: #9FEF00;
+}
+
+.featured-txt h4 {
+	margin: 5%;
+	color: #8799B5;
+	font-weight: 500;
+	font-size: 1.15em;
+}
 
 .resources-list{
 	margin: 9vw;
@@ -758,7 +834,6 @@ footer {
 	display: flex;
 	flex-wrap: wrap;
 }
-
 
 .resources-list div{
 	width: 26.5%;
