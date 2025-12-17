@@ -762,6 +762,7 @@ footer {
 
 .resources-list div{
 	width: 26.5%;
+	aspect-ratio: 103/110;
 	margin: 0.5%;
 	border: 1px solid #263143;
 	border-radius: 10px;
@@ -786,11 +787,39 @@ footer {
 		);
 }
 
+.resources-list div a{
+	width: 100%;
+	height: 100%;
+	text-decoration: none;
+	display: block;
+	position: relative;
+}
+
 .resources-list div img {
 	margin: 5%;
 	width: 90%;
 	height: auto;
 	border-radius: 10px;
+	transition: transform 0.5s ease;
+	transform-origin: center center;
+}
+
+.resources-list div a:hover img {
+	transform: scale(1.05);
+}
+
+.resources-list div h3 {
+	margin: 5%;
+	color: white;
+}
+
+.resources-list div a p {
+	position: absolute;
+	bottom: 5%;
+	left: 5%;
+	right: 5%;
+	margin: 0;
+	color: #9FEF00;
 }
 
 .resources-footer{
