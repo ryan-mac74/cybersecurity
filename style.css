@@ -751,6 +751,84 @@ footer {
 	width: fit-content;
 }
 
+
+.resources-list{
+	margin: 9vw;
+	width: 100%;
+	display: flex;
+	flex-wrap: wrap;
+}
+
+
+.resources-list div{
+	width: 26.5%;
+	margin: 0.5%;
+	border: 1px solid #263143;
+	border-radius: 10px;
+	background:
+		radial-gradient(
+			140% 120% at 50% 30%,
+			rgba(110, 140, 190, 0.18) 0%,
+			rgba(70, 90, 130, 0.12) 25%,
+			rgba(20, 30, 50, 0.0) 60%
+		),
+		radial-gradient(
+			120% 100% at 50% 80%,
+			rgba(40, 60, 100, 0.25) 0%,
+			rgba(10, 15, 25, 0.0) 55%
+		),
+		linear-gradient(
+			180deg,
+			#0c1422 0%,
+			#070c15 100%
+		);
+}
+
+.resources-list div img {
+	margin: 5%;
+	width: 90%;
+	height: auto;
+	border-radius: 10px;
+}
+
+.resources-footer{
+	align-items: center;
+	width: 100%;
+}
+
+.socmed{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin: auto;
+	width: 100%;
+	padding-bottom: 20px;
+	
+}
+.info {
+	padding-top: 20px;
+    display: flex;
+    align-items: center;
+	margin: auto;
+    gap: 30px;
+}
+
+.info a {
+    color: rgb(164, 177, 205);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color .2s;
+}
+
+.info a:hover {
+    color: #9fef00;
+}
+
+.info span {
+    color: rgb(164, 177, 205);
+    font-size: 0.9rem;
+}
+
 @media (min-width: 768px) {
     .card-ctn {
         width: 75%;
